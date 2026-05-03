@@ -1,0 +1,57 @@
+:root {
+  color-scheme: dark;
+  --bg: #020617;
+  --panel: #0f172a;
+  --panel-2: #111827;
+  --line: #223047;
+  --line-strong: #334155;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --soft: #cbd5e1;
+  --green: #22c55e;
+  --cyan: #38bdf8;
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --violet: #a78bfa;
+  --radius: 8px;
+  --speed: 180ms ease;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  height: 100%;
+  min-height: 100%;
+  width: 100%;
+  max-width: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Fira Sans", system-ui, sans-serif;
+  letter-spacing: 0;
+  max-width: 100%;
+  overflow-x: clip;
+  overflow-y: hidden;
+}
+body.modal-open {
+  overflow: hidden;
+}
+
+button, input { font: inherit; }
+button {
+  cursor: pointer;
+  color: inherit;
+  border: 0;
+}
+:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}
